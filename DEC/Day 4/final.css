@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#container {
+    border: 1px solid red;
+    height: 400vh;
+    background: red;
+    background-image: url(./image.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    
+}
+
+#container h1 {
+    color: white;
+    text-align: center;
+    font-size: 100px;
+}
+
+.circle {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, red, orange, yellow, green, blue, indigo, violet);
+}
